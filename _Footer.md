@@ -1,0 +1,1 @@
+_Thanks for visiting our wiki! You can contact the Greece Gladiators Programming Team at gladiatorsprogramming1591@gmail.com for any questions or concerns._
