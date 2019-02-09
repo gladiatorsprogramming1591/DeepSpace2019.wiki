@@ -1,5 +1,7 @@
 ![enter image description here](https://i.imgur.com/KfeF7PY.png)
 
+*Button layout in picture does not correspond to the chart. The picture shows a PlayStation button layout but our controllers have a XBOX button layout*
+
 # driveStick
 Input Name |Button/Axis |Command  |
 --|--|--|
