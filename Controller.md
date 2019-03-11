@@ -32,7 +32,7 @@ B|Button 3 |Elevator cargoship|
 Y|Button 4 |Elevator LV2 hatch|
 Left Bumper (LB)|Button 5 |Toggle claw fold|
 Right Bumper (RB)|Button 6 |Toggle claw|
-Left Trigger (LT)|Button 7 |  |
+Left Trigger (LT)|Button 7 |Limit switch override (hold)|
 Right Trigger (RT)|Button 8 |  |
 Back|Button 9 |Lift command group|
 Start|Button 10 |  |
